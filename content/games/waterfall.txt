@@ -1,0 +1,39 @@
+Cím: Waterfall (Vízesés)
+Típus: Kártyás ivós játék
+Létszám: 2–10 fő
+Kellékek: 1/2 pakli francia kártya, italok
+
+Leírás:
+Pörgős paklis játék, ahol minden kihúzott kártyaértékhez külön szabály vagy mini-szabály tartozik. A játék akkor ér véget, amikor mind a 8 király kihúzásra került.
+
+Szabályok:
+A kártyákat lefordítva egy kör alakzatban leterítjük az asztal közepére úgy, hogy középen hagyunk helyet egy pohárnak (a King's Cupnak). Majd körbe haladunk a játékosokon, és mindenki húz egy-egy lapot.
+
+Lapok értékei:
+2 - (Give out / Drink): Ha piros a lap, osztasz 2 kortyot; ha fekete, iszol 2 kortyot.
+
+3 - (Give out / Drink): Ha piros a lap, osztasz 3 kortyot; ha fekete, iszol 3 kortyot.
+
+4 - (Give out / Drink): Ha piros a lap, osztasz 4 kortyot; ha fekete, iszol 4 kortyot.
+
+5 - (Give out / Drink): Ha piros a lap, osztasz 5 kortyot; ha fekete, iszol 5 kortyot.
+
+6 - (Nose): Fogd meg az orrod! Aki utoljára fogja meg, iszik egy kortyot.
+
+7 - (Never Have I Ever): Mondj egy „Én még soha…” állítást! Aki már csinálta, iszik.
+
+8 - (Mate): Válassz egy ivópajtást! Ha az egyikőtök kap kortyot, a másiknak is innia kell. Ha egy új ivópajti választ téged, vagy te választasz valaki mást, a korábbi kapcsolat megtörik.
+
+9 - (Categories): Mondj egy témakört (pl. sörök, autómárkák), majd sorban mindenki mond egy odaillő szót. Aki hibázik, elakad vagy ismétel, iszik.
+
+10 - (Rule): Vezess be egy új szabályt, amely szinte bármi lehet. Ez a szabály a következő 10-es kihúzásáig érvényes.
+
+J - (Men): A fiúk isznak. (Kevesebb játékos esetén: az iszik, aki utoljára ivott egy kártya miatt.)
+
+Q - (Women): A lányok isznak. (Kevesebb játékos esetén: az iszik, aki utoljára nem ivott egy kártya miatt.)
+
+K - (King's Cup): Az első 3 király kihúzásakor a játékosok egy közös pohárba (a King's Cupba) helyeznek 3-féle alkoholtartalmú italt, a 4. király kihúzója pedig megissza a keveréket.
+
+A - (Waterfall): Indul a vízesés! Mindenki elkezdi inni a saját italát, és addig nem teheti le, amíg a mellette/előtte ülő le nem tette.
+
+Joker - A lap felfordítója dönti el, hogy ez milyen lapnak számít.

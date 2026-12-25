@@ -1,0 +1,3 @@
+content/submissions.json
+media/submissions/*
+!media/submissions/.gitkeep

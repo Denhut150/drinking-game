@@ -1,0 +1,26 @@
+Cím: Beer Pong (Sörpong)
+Típus: Ügyességi labdás ivós játék
+Létszám: Min. 2 fő (jellemzően 2v2)
+Kellékek: Sörpongasztal, 2×10 pohár, pingponglabdák, italok
+
+Leírás:
+A klasszikus asztali dobálós csapatsport: a cél az ellenfél összes poharát kidobni a pingponglabdákkal.
+
+Szabályok:
+Felállás - Mindkét térfélen háromszög alakzatban sorakozik fel a 10 pohár, a csúcsa az asztal közepe felé néz.
+
+Dobás - A csapat játékosai körönként egy-egy labdával dobnak az ellenfél poharaiba.
+
+Találat - Ha a labda beleesik egy pohárba, az ellenfélnek meg kell innia azt a poharat, és a pohár kikerül a játékból.
+
+Dupla - Ha mindkét csapattárs betalál ugyanabban a körben, a csapat újra dobhat.
+
+Pattanás - Ha a játékos a labdát pattintva dobja be a pohárba, akkor egy másik poharat is kiválaszthat – viszont a védő fél megpróbálhatja elütni a pattanó labdát.
+
+Challenge - Ha az első labda belemegy egy pohárba, a másik játékos eldöntheti, hogy bevállalja-e a kihívást. Ha igen, be kell dobnia a labdát ugyanabba a pohárba, ahová az első játékos dobott:
+  -  Ha sikerül, az összes körülötte lévő poharat is le kell venni.
+  -  Ha nem sikerül, az első dobás sem érvényes.
+
+Rendezés - Meccsenként egyszer lehet pohár rendezést kérni bármilyen szimpatikus alakzatba (pl. gyémánt, egyenes vonal), azzal a megkötéssel, hogy 4 pohár hosszú függőleges vonalba (az asztal közepe felé mutatva) nem lehet rendezni a poharakat.
+
+Revans - Ha az egyik oldalon elfogy az összes pohár, a másik csapatnak még megvan a 2 „revans” dobása. Ha valamelyik belemegy, a játék folytatódik, viszont annak a játékosnak már nincs több revánsa.

@@ -1,0 +1,72 @@
+Cím: Drunk Busdriver (Buszsofőr)
+Típus: Kártyás ivós játék
+Létszám: Min. 2 fő
+Kellékek: 2 pakli francia kártya (jokerekre nincs szükség) + italok
+
+Leírás:
+Klasszikus kártyás ivós játék, amely három szakaszból áll: az első rész a Busz, a második a Piramis, a harmadik pedig a Buszsofőr egyéni játéka a végén.
+
+Szabályok:
+1. szakasz — A BUSZ
+Minden játékos kap 5 darab lapot lefordítva, amelyeket maga elé helyez. Ezután sorban haladva a játékosok egyesével fordítják fel a lapjaikat a következő szabályok szerint:
+
+1. kör (Piros vagy fekete): Tippeld meg a lap színét!
+    Találat: 1 korty kiosztása egy másik játékosnak.
+    Hiba: 1 korty megivása.
+
+2. kör (Kisebb vagy nagyobb): Tippeld meg, hogy az új lap értéke kisebb, nagyobb vagy ugyanolyan-e, mint az előzőé!
+    Találat: 2 korty kiosztása.
+    Hiba: 2 korty megivása.
+    Azonos érték: Ha a játékos nem azonos értéket tippelt, a korty a 3-szorosára nő (2 × 3 = 6 korty). Ha a kártya nemcsak értékben, hanem szimbólumban (színben) is megegyezik, az büntetésül megduplázódik (6 × 2 = 12 korty).
+
+3. kör (Közte vagy kívül): Tippeld meg, hogy az új lap értéke a két előző lap közé esik-e!
+    Találat: 3 korty kiosztása.
+    Hiba: 3 korty megivása.
+    Azonos érték: Ha a játékos nem azonos értéket tippelt, a korty a 3-szorosára nő (3 × 3 = 9 korty). Ha a kártya nemcsak értékben, hanem szimbólumban is megegyezik, az megduplázódik (9 × 2 = 18 korty).
+
+4. kör (Szín / Szimbólum): Tippeld meg a lap pontos szimbólumát (káró, kőr, treff vagy pikk)!
+    Találat: 4 korty kiosztása.
+    Hiba: 4 korty megivása.
+
+5. kör (Teljes lap): Tippeld meg az új lap pontos értékét és szimbólumát is egyszerre! Mindenki tippel egyet, majd a játékosok egyszerre fordítják fel a lapjaikat:
+    Ha bárkinél van olyan lap, amelyet te tippeltél meg, 10 kortyot osztasz ki.
+    Ha nálad van a saját magad által tippelt lap, 15 kortyot osztasz ki.
+    Hiba: Ha nem találtad el a lapot, 5 korty megivása a büntetés.
+
+Ha a játékosok ezzel megvannak, mindenki maga előtt hagyja a felfordított lapjait, és az asztal közepére kirakunk egy „buszt”:
+    Két sort készítünk 8–8 függőleges lappal, a 8. lapok után pedig középre helyezünk egy-egy lapot a 9. helyre, de középre. Ezután 2–2 lapot vízszintesen az eredeti két sor oldalára helyezünk.
+    A felső sor az ivós sor: azonos értékű lapnál annyiszor kell inni, ahányadik lapról van szó, azonos szimbólum esetén pedig a kortyok száma duplázódik.
+    Az alsó sor az osztós sor: itt minden ugyanúgy működik, viszont a játékosok osztják a kortyokat.
+    Az ivós sor oldalán lévő vízszintes lapok az elsőnél 1 feles ivását, a második lapnál pedig 2 feles ivását jelentik. Az osztós sornál pedig feleseket osztunk ki.
+    A játék utolsó lapjánál, ha valakinek van azonos értékű lapja, lehúzza a maradék piáját.
+
+2. szakasz — A PIRAMIS
+Minden játékos kap 4 darab lapot, amelyeket megnézhet, de a többieknek nem mutathatja meg. Az asztal közepére a kártyákból egy piramist kell előkészíteni 5-ös alappal: a sorok lentről felfelé 5, 4, 3, 2 és 1 lapból állnak. Ez a szakasz nem körbehaladva zajlik: bárki bármikor letehet egy lapot.
+
+A sorok alapértékei a következők:
+  -  5 lapos sor: 2 korty kiosztása
+  -  4 lapos sor: 4 korty kiosztása
+  -  3 lapos sor: 6 korty kiosztása
+  -  2 lapos sor: 8 korty kiosztása
+  -  1 lapos sor: 10 korty kiosztása
+(Azonos szimbólum esetén a kortyok száma itt is megduplázódik.)
+
+A játék menete:
+Felfordításra kerül az első (5 lapos) sor összes kártyája. Innentől kezdve bármelyik játékos leteheti a kezéből a lent lévővel azonos értékű lapját, és kiválaszthat egy játékost, akit „kihív” ivásra.
+Ha a kihívott játékos nem tud a kezéből azonos értékű lapot rárakni, megissza az adott sorhoz tartozó kortyot (az 5 lapos sornál 2 kortyot).
+Ha a kihívott játékos tud ugyanolyan értékű lapot tenni, a kortyok számát megduplázva visszaküldi azt a kihívónak. Ez a folyamat mindaddig folytatódhat, amíg a játékosok tudnak lapot tenni.
+Jó tanács (Fun fact): Nem ajánlott egyszerre több embert kihívni (szétosztani a kortyokat a játékosok között), mert ha a kihívottak visszaütnek, az eredeti összeg halmozódva duplázódik meg!
+Példa: A 3 lapos sornál a büntetés 6 korty. A kihívó elosztja a kortyokat: 2-2-2 korty az 1., 2. és 3. játékosnak.
+Ha az 1. játékos rárak egy azonos lapot, a kihívó 12 kortyot iszik vissza (6 × 2 = 12).
+Ha a 2. játékos is tud lapot tenni, az újabb 12 kortyot jelent (12 + 6 × 2 = 24).
+Ha a 3. játékos lapja nemcsak értékben, hanem szimbólumban is megegyezik, akkor a duplázódás miatt ő egyedül 24 kortyot ad vissza (6 × 2 = 12, ami a szimbólum miatt 12 × 2 = 24).
+Így a kihívónak a végén összesen 48 kortyot kell meginia. Ezért ne oszd szét a kortyokat!
+A szakasz akkor ér véget, amikor a piramis utolsó (legfelső) lapja is felfordításra kerül. Az a játékos lesz a Buszsofőr a következő részben, akinek a kezében a legtöbb lap maradt. Pontegyenlőség esetén maximum 2 buszsofőr lehet párhuzamosan. Ha 3 vagy több játékosnak van ugyanannyi lapja, licitálniuk kell: aki a legmagasabb lapot húzza, az megússza a sofőrséget.
+
+3. szakasz — A BUSZSOFŐR
+A buszsofőr(ök) elé 5 lap kerül kiterítésre a következő elrendezésben: 3 lap felfordítva, 2 lap lefordítva, majd 1 lap felfordítva.
+A sofőr sorban tippel (kisebb, nagyobb vagy azonos) az első laptól kezdve. Minden tippnél egy új lap kerül a kiterített kártyára. (A lefordított lapok értékét a sofőr előre nem tudhatja.)
+Ha a tipp hibás: A sofőr megiszik 1 kortyot, és a játék elölről kezdődik az 1. laptól.
+Azonos érték esetén: Ha a húzott lap értéke megegyezik a lenti lappal (és nem ezt tippelte), a sofőr 3 kortyot iszik; ha a szimbólum is azonos, akkor 6 kortyot.
+A sofőr akkor nyer, ha mind az 5 lapon hiba nélkül sikerül végigérnie.
+Jó szórakozást!
